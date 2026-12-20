@@ -196,7 +196,7 @@ Report the actual number of responses and the date range, with a chart or table 
 
 **Owner** CS 1  
 **Issue** #20  
-**Depends on** None. Ready to start.
+**Depends on** U15 (#16), which creates docs/submission.md  
 
 State in README and in a section of docs/submission.md (created by U15) which third-party AI tools were used and for what (Codex for planning and code, Claude Code for PR review, Antigravity for UI design), that all demo data is fictional, and that clinical content needs professional sign-off before any real use.
 

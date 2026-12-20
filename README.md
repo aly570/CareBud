@@ -8,7 +8,7 @@ CareBud is a hackathon prototype for the time between clinic visits. A clinician
 
 | Owner | Start now | Later |
 | --- | --- | --- |
-| CS 1 · integration | U01 · sign-in, permissions and shared data contract, U19 · AI tools disclosure | U09 · QR sharing, U16 · technical plan, U12 · release |
+| CS 1 · integration | U01 · sign-in, permissions and shared data contract | U09 · QR sharing, U16 · technical plan, U19 · AI tools disclosure, U12 · release |
 | CS 2 · clinician tools | U02 · care-plan editor | U06 · publication, U08 · diary and follow-up |
 | CS 3 · patient app | U03 · daily plan, U14 · visual design | U13 · public demo link, U07 · reminders and progress |
 | Mechanical engineering · human factors | U05 · patient journey and test design, U18 · survey, U15 · team profile | U11 · usability testing and demo, U17 · pitch deck |
