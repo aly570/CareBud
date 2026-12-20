@@ -174,7 +174,7 @@ Every number has a source and date or is labelled an assumption. The plan separa
 
 **Owner** Mechanical engineering  
 **Issue** #18  
-**Depends on** U15 (#16), U16 (#17), U11 (#11)
+**Depends on** U15 (#16), U16 (#17), U11 (#11), U18 (#19)
 
 Build the pitch deck: problem, solution, live demo, evidence (survey and usability results), market, implementation plan, team. Write a timed script that matches the U11 (#11) demo script.
 
